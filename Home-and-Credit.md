@@ -4,4 +4,4 @@ First and foremost, I cannot take all the credit for this project. I started out
 
 I started with trying to find a way to loop over all Revit files in a server location. I may not know what year/build of Revit they were built under, but I know I need to do something with them. Enter Lightning. This builds upon the work of Andreas and adds additional functionality to this workflow to allow the end user to pass in the place to find some types of Revit project files, i.e. `.rvt` files, and then act upon them. There are a number of arguments that are available to the user that I am very excited about. Being able to open any type of Revit Project file, connection to a database that allows you to query directly in the node, and the ability to run in a multi-process environment straight in the node really give you flexibility when working.
 
-Without further ado, let's get started with explanation of the package.
+Without further ado, let's get started.
