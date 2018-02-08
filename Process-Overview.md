@@ -1,0 +1,1 @@
+The Automation process of Lighting is fairly straightforward. In a 
