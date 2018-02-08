@@ -4,4 +4,6 @@ The Automation process of Lighting is fairly straightforward. In a [Parent / Mas
 
 The [Parent / Master Graph](https://github.com/kraftwerk15/Lightning/wiki/Parent---Master-Graph) will contain a limited number of nodes, but plays a key role. This process is completed in Dynamo Sandbox, a separate executable that allows us to work with a visual programming application without attaching to the Revit environment. For the purposes of Lightning, the package is expecting a list of folder locations and a project number to begin the search. After finding any of the files in those folder locations, we will start Revit and then execute the Child / Slave graph.
 
-The
+The [Child / Slave Graph](https://github.com/kraftwerk15/Lightning/wiki/Child---Slave-Graph) will contain all of the content that we would like to query or execute with the Revit model. This could be grabbing errors, number of elements, or any number of items that the Revit API will allow us to extract. The Child graphs can vary depending on instance. The one thing to note here is that only one Child graph can run when starting the Revit process. If attempting to run multiple graphs, you will have to start Revit, run graph one, close Revit, open Revit, run graph two, then close Revit.
+
+We will cover more about the Child / Slave Graph on its proper page.
