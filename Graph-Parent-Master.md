@@ -2,6 +2,6 @@ The Parent or Master Graph will drive the process of searching and finding the f
 
 The main component of this process is the Journal.ByFolderPath node. 
 
-![journal.byfolderpath](https://thelawrencegroup-my.sharepoint.com/:i:/p/mgray/EZIl7ocekkpHn7irij5q58gB8ez5Fnz0kz__9iUWUUMJ6Q?e=e1DAcR)
+![journal.byfolderpath](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/WarningAutomation/images/journal.byfolderpath.PNG)
 
 The Parent Graph can be very lightweight or can make multiple database calls. This is really up to you and your workflow and needs.
