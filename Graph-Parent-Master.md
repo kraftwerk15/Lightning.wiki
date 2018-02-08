@@ -15,4 +15,12 @@ There are additional arguments after this are optional.
 * Multithreading takes an integer of how many processes you would like to run concurrently. This will help if there are a number of files to work through and a large amount of computer resources to work through said files.
 
 This same node outputs multiple items that can be very useful for after this process is completed.
+
+* CentralFilePath: This returns the list of all of the Central File Paths that were found. 
+* JournalFilePath: This is a list of Journal files that were created through the node that could be deleted after the process is completed.
+* FindTime: The amount of time it took to loop over the inputs from the FolderLocations node and find files or return errors.
+* RunTime: The amount of time it took to run the process of all the Revit files. Keep in mind this will be the time difference between the start of any Revit process to the finish of any Revit process.
+* FailedMessage: Returns a list of message from items that could not be found. This can include @kraftwerk15 find error messages.
+*FailedStatus: For all items, returns if the process was Successful or a Failure.
+
 The Parent Graph can be very lightweight or can make multiple database calls. This is really up to you and your workflow and needs.
