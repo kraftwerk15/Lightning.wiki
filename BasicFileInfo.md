@@ -20,6 +20,5 @@ Second, there are some regular expressions after a list of files that match the 
 
 While this example is looking at .RTE files, it will still very much illustrate the point. In this scenario, there are multiple types of files, but also multiple naming conventions that must be worked through. There are .CSV files along with our theoretical .RVT file. The BasicFileInfo works through all of this and removes all of the (Recovery) and the .0090. files to only give me the files that I really want to know more information about. That being said, if you have (Recovery) or back-up (.0090.) files that you are still using as a Central File, this will need to be modified to gain intelligence on these models.
 
-Finally, I did experience problems with one particular part of 
+Finally, I did experience problems with one particular part of BasicFileInfo when encountering files that were standalone files, i.e. not a Workshared environment. We have some projects were they do not need Worksharing capabilities. If a user was actively in the project when Lightning attempted to access it, an exception was thrown. Some code that was modified allows us to just skip over this file if it is actively being used rather than throwing the exception.
 
-![](https://thelawrencegroup-my.sharepoint.com/:i:/g/personal/micah_gray_thelawrencegroup_com1/EcUUBMrGfkRAp3q8bBOQia0Bzx0F7YDE5EXTImmSzvIYUA?e=eLtcyM)
