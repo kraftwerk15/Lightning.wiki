@@ -22,3 +22,4 @@ While this example is looking at .RTE files, it will still very much illustrate 
 
 Finally, I did experience problems with one particular part of BasicFileInfo when encountering files that were standalone files, i.e. not a Workshared environment. We have some projects were they do not need Worksharing capabilities. If a user was actively in the project when Lightning attempted to access it, an exception was thrown. Some code that was modified allows us to just skip over this file if it is actively being used rather than throwing the exception.
 
+![](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/WarningAutomation/images/standaloneFile.PNG)
