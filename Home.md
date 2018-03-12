@@ -1,3 +1,8 @@
+![](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/images/lightningLogo-01.png)
+
+
+***
+
 Thank you for taking a look at this package and potentially using it in your daily or weekly workflow using Autodesk Revit and Dynamo.
 
 First and foremost, I cannot take all the credit for this project. I started out by looking, just researching, if automating Revit could even be possible, which led me to Andreas Dieckmann (andydandy74) and his package called Dynamo Automation, found here: [https://github.com/andydandy74/DynamoAutomation](https://github.com/andydandy74/DynamoAutomation). What a great utility! While I had to re-write some of the code to be able to make it work with a new process, I would not be here without that. Thank you, Andreas.
