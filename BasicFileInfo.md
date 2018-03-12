@@ -14,5 +14,8 @@ In fact, it was such a large process, that it was shipped out to its own file.
 
 This file also does some critical things that helps reduce the number of files that we are looking at during this process. First, this will only look for files with ".RVT" as its file extension, since in this process, I only wanted to work with Revit Projects. This could be easily modified to work with some other type of file or potentially another node added to look for a particular file extension.
 
-Second, there are some regular expressions after a list of files that match the .RVT file extension that removes any temporary or recovery files that may have been placed in this file location.
+Second, there are some regular expressions after a list of files that match the .RVT file extension that removes any back-up or recovery files that may have been placed in this file location.
 
+![](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/WarningAutomation/images/fileExamples.PNG)
+
+While this example is looking at .RTE files, it will still very much illustrate the point. In this scenario, there are multiple types of files, but also multiple naming conventions that must be worked through. There are .CSV files along with our theoretical .RVT file. The BasicFileInfo works through all of this and removes all of the (Recovery) and the .0090. files to only give me the files that I really want to know more information about. That being said, if you have (Recovery) or back-up (.0090.) files that you are still using as a Central File, this will need to be modified to gain intelligence on these models.
