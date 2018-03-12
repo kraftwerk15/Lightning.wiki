@@ -8,3 +8,4 @@ This custom widget walks through the process in order compared to pages above:
 
 [Graph- Child/Slave](https://github.com/kraftwerk15/Lightning/wiki/Graph-Child-Slave)
 
+[Accessories of the Package](https://github.com/kraftwerk15/Lightning/wiki/The-Accessories-of-the-Package)
