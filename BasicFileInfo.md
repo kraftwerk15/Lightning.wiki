@@ -12,7 +12,7 @@ In fact, it was such a large process, that it was shipped out to its own file, b
 
 [BasicFileInfo in Lightning](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/WarningAutomation/BasicFileInfo.cs)
 
-This file also does some critical things that helps reduce the number of files that we are looking at during this process. First, this will only look for files with ".RVT" as its file extension, since in this process, I only wanted to work with Revit Projects. This could be easily modified to work with some other type of file or potentially another node added to look for a particular file extension. Not part of the main process, but nodes are built and included in this package.
+This file also does some critical things that helps reduce the number of files that we are looking at during this process. First, this will only look for files with ".RVT" as its file extension, since in this process, I only wanted to work with Revit Projects. This could be easily modified to work with some other type of file or potentially another node added to look for a particular file extension. Not part of the main process, but nodes are built and included in this package. See [Directory.cs](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/WarningAutomation/Directory.cs)
 
 Second, there are some regular expressions after a list of files that match the .RVT file extension that removes any back-up or recovery files that may have been placed in this file location.
 
