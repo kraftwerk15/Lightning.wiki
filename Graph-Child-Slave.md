@@ -1,1 +1,3 @@
-Content here.
+Here is where we can actually have some fun and gather information about our projects. The Children will be called from each and every one of our Revit files we have asked our Sandbox Parent to open.
+
+The information that you can retrieve from Revit is really only limited by what is commonly available from the API of Revit, which has expanded considerably as of late to include about 95% of the information you will want from these projects.
