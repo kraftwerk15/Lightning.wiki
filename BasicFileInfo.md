@@ -19,3 +19,7 @@ Second, there are some regular expressions after a list of files that match the 
 ![](https://github.com/kraftwerk15/Lightning/blob/master/WarningAutomation/WarningAutomation/images/fileExamples.PNG)
 
 While this example is looking at .RTE files, it will still very much illustrate the point. In this scenario, there are multiple types of files, but also multiple naming conventions that must be worked through. There are .CSV files along with our theoretical .RVT file. The BasicFileInfo works through all of this and removes all of the (Recovery) and the .0090. files to only give me the files that I really want to know more information about. That being said, if you have (Recovery) or back-up (.0090.) files that you are still using as a Central File, this will need to be modified to gain intelligence on these models.
+
+Finally, I did experience problems with one particular part of 
+
+![](https://thelawrencegroup-my.sharepoint.com/:i:/g/personal/micah_gray_thelawrencegroup_com1/EcUUBMrGfkRAp3q8bBOQia0Bzx0F7YDE5EXTImmSzvIYUA?e=eLtcyM)
